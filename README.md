@@ -3,9 +3,13 @@ FEATURES
 
 
 1.Add Tasks: Users can add new tasks to the list.
+
 2.Update Tasks: Users can edit the details of existing tasks.
+
 3.Delete Tasks: Users can remove tasks from the list.
+
 4.Clear All Tasks: Users can clear all tasks with a single click.
+
 5.Progress Tracker: Visual representation of the task completion status.
 
 USAGE

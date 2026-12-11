@@ -1,4 +1,7 @@
 FEATURES
+
+
+
 1.Add Tasks: Users can add new tasks to the list.
 2.Update Tasks: Users can edit the details of existing tasks.
 3.Delete Tasks: Users can remove tasks from the list.
@@ -6,6 +9,9 @@ FEATURES
 5.Progress Tracker: Visual representation of the task completion status.
 
 USAGE
+
+
+
 1.Adding Tasks: Enter task details and click "Add Task" to add a new task.
 2.Updating Tasks: Click on a task to edit its details.
 3.Deleting Tasks: Click the trash icon next to a task to delete it.

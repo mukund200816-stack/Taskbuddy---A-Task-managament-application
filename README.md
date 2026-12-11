@@ -13,4 +13,6 @@ Deleting Tasks: Click the trash icon next to a task to delete it.
 Clearing All Tasks: Click the "Clear All Tasks" button to remove all tasks.
 Progress Tracker: View the progress of your tasks in the progress tracker.
 
+![image alt](https://github.com/mukund200816-stack/Taskbuddy---A-Task-managament-application/blob/6c94fb2ddb33b4eb7e87e1a5b08edc625857659c/taskbuddy%20image.png)
+
 
